@@ -22,7 +22,18 @@
   </a>
 </p>
 
-<meta name="google-site-verification" content="RVB_u5vMbINeT2WoOdUikwIadNsTy-XpZ0W0mAfgLfc" />
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://narayanganj-polytechnic-institute.netlify.app/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+</urlset>
+
 Diploma student in Computer Science & Technology (CST)
 Passionate about Java backend development 
 Interested in building scalable server-side applications.
