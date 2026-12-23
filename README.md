@@ -23,16 +23,10 @@
 </p>
 
 
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+User-agent: *
+Allow: /
 
-  <url>
-    <loc>https://narayanganj-polytechnic-institute.netlify.app/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-</urlset>
+Sitemap: https://narayanganj-polytechnic-institute.netlify.app/sitemap.xml
 
 Diploma student in Computer Science & Technology (CST)
 Passionate about Java backend development 
