@@ -23,11 +23,6 @@
 </p>
 
 
-User-agent: *
-Allow: /
-
-Sitemap: https://narayanganj-polytechnic-institute.netlify.app/sitemap.xml
-
 Diploma student in Computer Science & Technology (CST)
 Passionate about Java backend development 
 Interested in building scalable server-side applications.
